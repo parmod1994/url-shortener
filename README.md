@@ -31,7 +31,7 @@ This project satisfies:
 ## 🚀 Setup Instructions
 
 Clone:
-git clone https://github.com/parmod1994/laravel-url-shortener.git
+git clone https://github.com/parmod1994/url-shortener.git
 cd <your-project-folder>
 
 Install dependencies:
